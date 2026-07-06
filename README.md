@@ -70,4 +70,4 @@ npm run dev
 ```
 
 ## Developed By
-Mythri Sarla — AP24110012034
+Shaik Neelofar - AP24110011993
